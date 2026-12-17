@@ -1,0 +1,2 @@
+# Shared CI Toolkit
+Two independent services: billing totals and inventory availability. Both have three tests and separate manually triggered CI workflows. Their duplicated CI steps are a maintenance problem. Preserve independent callers and read-only permissions while consolidating the common implementation. Each caller must run tests in its own directory. No external dependencies or secrets are needed.
